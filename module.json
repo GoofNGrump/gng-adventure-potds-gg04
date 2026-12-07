@@ -47,5 +47,8 @@
         "compatibility": {}
       }
     ]
-  }
+  },
+  "url": "https://github.com/GoofNGrump/gng-adventure-potds-gg04",
+  "manifest": "https://raw.githubusercontent.com/GoofNGrump/gng-adventure-potds-gg04/main/module.json",
+  "download": "https://github.com/GoofNGrump/gng-adventure-potds-gg04/releases/download/gng-adventure/pyramid-of-the-death-shaper.zip"
 }
