@@ -1,0 +1,51 @@
+{
+  "id": "pyramid-of-the-death-shaper",
+  "title": "Pyramid of the Death Shaper",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13"
+  },
+  "description": "<p>An apostate mage long ago reached for power over death itself. The gods made example of him and his followers, but whispers of the treasures collected within their pyramid have drawn attention. Scouting parties have been lost. Can anyone get out with both wealth and their lives?</p><p>An OSR-styled adventure location, organized for use at the table</p>",
+  "authors": [
+    {
+      "name": "Alexander Tzakis",
+      "email": "goof@goofandgrump.com",
+      "url": "goofandgrump.com",
+      "discord": "Glyph0s#3575",
+      "flags": {}
+    },
+    {
+      "name": "James Ekdahl",
+      "email": "grump@goofandgrump.com",
+      "url": "goofandgrump.com",
+      "flags": {}
+    }
+  ],
+  "flags": {
+    "canUpload": true
+  },
+  "packs": [
+    {
+      "name": "pyarmid-of-the-death-shaper",
+      "label": "Pyramid of the Death Shaper",
+      "path": "packs/pyarmid-of-the-death-shaper",
+      "type": "Adventure",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "shadowdark",
+      "flags": {}
+    }
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "shadowdark",
+        "type": "system",
+        "compatibility": {}
+      }
+    ]
+  }
+}
